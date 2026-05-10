@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern Coffee Store - Enjoy the best coffee online">
+    <title>Coffee Haven</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/logo.jpg">
+
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <img src="images/logo.jpg" alt="Coffee Haven Logo" class="logo">
+        <h1>Welcome to Coffee Haven</h1>
+        <nav>
+            <div class="menu-toggle" id="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+             <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="about">
+        <h2>About Us</h2>
+        <video controls>
+            <source src="video/COFFEE B ROLL - Daniel Schiffer Inspired.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video> 
+        <section class="columns">
+        <p>We craft the finest coffee with love and precision. class="columns"</p>
+        <p>Welcome to Coffee Haven, where passion meets perfection in every cup! Nestled in the heart of the city, our café is a haven for coffee lovers seeking rich flavors and a cozy ambiance.</p>
+        <p>We source the finest coffee beans from around the world and craft every brew with care, ensuring you get the perfect balance of aroma and taste. Whether you're here for a quick espresso, a creamy latte, or a relaxing moment with friends, we promise an unforgettable experience</p>
+    </section>
+        <section id="menu">
+            <h2>Our Menu</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="images/espresso.avif" alt="Espresso">
+                    <h3>Espresso</h3>
+                    <p>Rich and bold, perfect for a quick boost.</p>
+                    <p>1.2BD</p>
+                </div>
+                <div class="menu-item">
+                    <img src="images/latte.webp" alt="Latte">
+                    <h3>Latte</h3>
+                    <p>Smooth espresso blended with steamed milk.</p>
+                    <p>2.5BD</p>
+                </div>
+                <div class="menu-item">
+                    <img src="images/cappuccino.png" alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <p>A classic mix of espresso, steamed milk, and foam.</p>
+                    <p>2.4BD</p>
+                </div>
+                <div class="menu-item">
+                    <img src="images/mocha.jpg" alt="Mocha">
+                    <h3>Mocha</h3>
+                    <p>Espresso, chocolate, and steamed milk combined.</p>
+                    <p>2.5BD</p>
+                </div>
+                <div class="menu-item">
+                    <img src="images/coffee.jpg" alt="Iced Coffee">
+                    <h3>Iced Coffee</h3>
+                    <p>Chilled coffee with a smooth and refreshing taste.</p>
+                    <P>2.6BD</P>
+                </div>
+            </div>
+        </section>
+    
+    <section id="testimonials">
+        <h2>Customer Reviews</h2>
+        <details>
+            <summary>khalifa Doe</summary>
+            <p>"Best coffee I've ever had! Highly recommend!"</p>
+        </details>
+        <details>
+            <summary>sara Smith</summary>
+            <p>"Amazing ambiance and rich flavors. A must-visit!"</p>
+        </details>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            <span class="error" id="nameError"></span>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <span class="error" id="emailError"></span>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+    
+    <audio controls>
+        <source src="audio/thank you ! sound effect. no copyright ..mp3" type="audio/mpeg">
+        Your browser does not support the audio tag.
+    </audio>
+    <script src="script.js"></script>
+    <section id="quiz">
+        <h2>Coffee Quiz</h2>
+        <p>What is the main ingredient in a Latte?</p>
+        <button class="quiz-option" data-answer="wrong">Water</button>
+        <button class="quiz-option" data-answer="correct">Milk</button>
+        <button class="quiz-option" data-answer="wrong">Tea</button>
+        <p id="quizFeedback"></p>
+    </section>
+    <script src="script.js"></script>
+</body>
+<footer>
+    <p>&copy; 2026 Coffee Haven. All rights reserved.</p>
+</footer>
+</html>
